@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6v0298/i/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 臨淮王像碑
+  edition:
+    short: i
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/I/I01/I01n0098.xml
+    old_id: I01n0098
+hash: sha256:5b2e0f68fc1160f96d89b0dd00331daa4d92c63a366bed747d503f59b9c959ba

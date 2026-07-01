@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6v0298/I/v1
+canonical_location: https://kanripo.org/bkk/KR6v0298/I/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 臨淮王像碑
+  identifiers:
+    krp: KR6v0298
+    cbeta: I01n0098
+    cbeta_old_id: I01n0098
+    authorityid: CA0008233
+    json_key: I0098
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/I/I01/I01n0098.xml
+    old_id: I01n0098
+  edition:
+    short: I
+assets:
+  parts:
+  - {seq: 0, filename: KR6v0298_000-I.yaml, hash: 'sha256:5b2e0f68fc1160f96d89b0dd00331daa4d92c63a366bed747d503f59b9c959ba'}
+  - {seq: 1, filename: KR6v0298_001-I.yaml, hash: 'sha256:de4b5c1cc9b312ed7c1db9a2229b060fe2a21c54b69303c7d668f003b9dc3074'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6v0298_000-I.markers.yaml, hash: 'sha256:671cc24c86ae6a35bd69c30fcccd6df9856015540452501ced593ea759fd976e'}
+  - {seq: 1, role: markers, filename: assets/KR6v0298_001-I.markers.yaml, hash: 'sha256:b2538d5b4cea88f2d23006d103166bf53c1a383f493e7cbc6d361fa398a5e8ce'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6v0298_I_001-juan-start
+    span:
+    - body
+    - 0
+    - 1643
+  label: 臨淮王像碑
+  type: juan
+  level: 1
+hash: sha256:ca90a2904ec618ac9b2c728c7c574002f4f23ef2b8f1a058252ecfa5ec35d487
