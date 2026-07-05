@@ -25,9 +25,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6v0298_000.yaml, hash: 'sha256:5b2e0f68fc1160f96d89b0dd00331daa4d92c63a366bed747d503f59b9c959ba'}
-  - {seq: 1, filename: KR6v0298_001.yaml, hash: 'sha256:7da02e8bbe9272419ceb993d6a179ba972ea06aa53c99b81a7f868b775223e07'}
+  - {seq: 1, filename: KR6v0298_001.yaml, hash: 'sha256:de4b5c1cc9b312ed7c1db9a2229b060fe2a21c54b69303c7d668f003b9dc3074'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6v0298_001.markers.yaml, hash: 'sha256:e7e4a4e501b1a24661d6138c0fab507859bba23adbd9e0aa5a8a90cf9a8942a3'}
+  - {seq: 0, role: markers, filename: assets/KR6v0298_000.markers.yaml, hash: 'sha256:5776d540ead2f3f86b7947d483fd1fe50245ab6af6feb15fcad0b95cdc973fe8'}
+  - {seq: 1, role: markers, filename: assets/KR6v0298_001.markers.yaml, hash: 'sha256:1d7a0c3d79f430e3bca85b9ef8f530397fef78e6808e6ec449b7b566a3a82a8e'}
 table_of_contents:
 - ref:
     seq: 1
@@ -39,7 +40,4 @@ table_of_contents:
   label: 臨淮王像碑
   type: juan
   level: 1
-hash: sha256:a2b9bda3cebc1cd85a6ac6f6018e4a454d54825b123423c9fa5907093802869b
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:c908c22ef0a14b34c24ad9b39478f31742d72c0d945a7ba262adef9a1370f3e2
