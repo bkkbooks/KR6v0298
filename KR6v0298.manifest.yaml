@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6v0298/v1
 canonical_location: https://kanripo.org/bkk/KR6v0298/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 臨淮王像碑
   identifiers:
@@ -25,10 +25,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6v0298_000.yaml, hash: 'sha256:5b2e0f68fc1160f96d89b0dd00331daa4d92c63a366bed747d503f59b9c959ba'}
-  - {seq: 1, filename: KR6v0298_001.yaml, hash: 'sha256:de4b5c1cc9b312ed7c1db9a2229b060fe2a21c54b69303c7d668f003b9dc3074'}
+  - {seq: 1, filename: KR6v0298_001.yaml, hash: 'sha256:6e924359caba777b177fb9d31c784f8e7c9700ddd5d8d0ec25f41c01bb013791'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6v0298_000.markers.yaml, hash: 'sha256:5776d540ead2f3f86b7947d483fd1fe50245ab6af6feb15fcad0b95cdc973fe8'}
-  - {seq: 1, role: markers, filename: assets/KR6v0298_001.markers.yaml, hash: 'sha256:1d7a0c3d79f430e3bca85b9ef8f530397fef78e6808e6ec449b7b566a3a82a8e'}
+  - {seq: 1, role: markers, filename: assets/KR6v0298_001.markers.yaml, hash: 'sha256:6483c48e67662e82d2c10ec2f8582d46a45912e5817395a04d9e34baf507c48e'}
 table_of_contents:
 - ref:
     seq: 1
@@ -40,4 +40,7 @@ table_of_contents:
   label: 臨淮王像碑
   type: juan
   level: 1
-hash: sha256:c908c22ef0a14b34c24ad9b39478f31742d72c0d945a7ba262adef9a1370f3e2
+hash: sha256:0ac7f8d99841bcae1a2e1d8840ee6f44c93f3437daea94f7ad408f4fb87a3a29
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
